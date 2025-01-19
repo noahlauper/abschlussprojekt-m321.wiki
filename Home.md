@@ -6,14 +6,15 @@ Dieses Projekt implementiert eine moderne E-Commerce-Plattform basierend auf ein
 
 ## Systemarchitektur
 
-![image](https://github.com/user-attachments/assets/290c6846-0dde-4b3c-8d17-1ed0dcc8a0bf)
+![image](https://github.com/user-attachments/assets/4846fa28-edc5-4fc9-b1e8-dddb1f85fa1f)
 
 _Abbildung 1: Systemarchitektur der E-Commerce Plattform_
 
 ### Frontend
-- Single Page Application mit React
+- Application mit Angualar
 - Responsive Design für verschiedene Endgeräte
 - Kommunikation mit Backend ausschließlich über API Gateway
+- Für styling Ionic
 
 ### Backend Services
 
@@ -74,9 +75,9 @@ _Abbildung 1: Systemarchitektur der E-Commerce Plattform_
 ## Technologie Stack
 
 ### Frontend
-- React.js
+- Angular CLI
 - TypeScript
-- Tailwind CSS
+- Ionic
 
 ### Backend
 - Spring Boot
@@ -102,3 +103,24 @@ _Abbildung 1: Systemarchitektur der E-Commerce Plattform_
 - Sprint 1 (05.12.2024): Projektdefinition & Repository Setup
 - Sprint 2 (12.12.2024): Architekturskizze & Wiki
 - Finale Abgabe: 16.01.2024
+
+# Projektreflexion
+
+## Teamarbeit und Umsetzung
+Die Zusammenarbeit im Team verlief sehr positiv und effizient. Durch regelmässige Absprachen und eine klare Aufgabenverteilung konnten wir den Grossteil der geplanten Funktionalitäten erfolgreich implementieren. Die wöchentlichen Iterationen haben uns dabei geholfen, den Überblick über den Projektfortschritt zu behalten und frühzeitig auf Herausforderungen zu reagieren.
+
+## Erfolge
+Die grundlegende Microservices-Architektur wurde erfolgreich aufgesetzt und die meisten Services arbeiten wie geplant zusammen. Besonders positiv hervorzuheben ist die reibungslose Implementierung der Datenbankstruktur. Das Aufsetzen der MySQL-Datenbank mit getrennten Schemas für die verschiedenen Services verlief problemlos und bildete eine solide Grundlage für die Entwicklung.
+
+Die Integration von Eureka für Service Discovery sowie die Implementierung des API Gateways als zentralen Eingangspunkt haben sich als richtige Architekturentscheidungen erwiesen. Auch die Frontend-Entwicklung mit Angular und Ionic verlief planmässig und ermöglichte uns die Entwicklung einer ansprechenden Benutzeroberfläche.
+
+## Herausforderungen und nicht implementierte Features
+Gegen Projektende sind wir auf einen hartnäckigen Datenbankfehler gestossen, der beim Hinzufügen von Produkten zum Warenkorb auftrat. Trotz intensiver Fehlersuche konnte dieser Bug leider nicht mehr vor der finalen Abgabe behoben werden.
+
+Einige der ursprünglich geplanten fortgeschrittenen Features mussten wir aus Zeit- und Komplexitätsgründen zurückstellen:
+
+- Die Integration von Apache Kafka für eine Event-Driven Architecture wurde nicht umgesetzt, da die Einarbeitung in die Technologie mehr Zeit erfordert hätte als verfügbar war
+- Das Circuit Breaker Pattern wurde aufgrund seiner Komplexität nicht implementiert, da wir uns auf die Kernfunktionalitäten konzentrieren mussten
+
+## Fazit
+Insgesamt können wir mit dem erreichten Projektergebnis zufrieden sein. Die grundlegenden Anforderungen an eine E-Commerce-Plattform wurden erfüllt, und die gewählte Microservices-Architektur hat sich als tragfähig erwiesen. Die nicht implementierten Features sowie der verbleibende Datenbankfehler bieten Potenzial für zukünftige Verbesserungen und Erweiterungen des Systems.
